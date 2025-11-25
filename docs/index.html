@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flowchart Pembayaran Piutang Dagang</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fafafa;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 60px;
+        padding: 20px;
+    }
+
+    /* Flowchart area */
+    .flowchart {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    /* Legend area */
+    .legend {
+        width: 240px;
+        padding: 20px;
+        background: #ffffff;
+        border: 2px solid #cccccc;
+        border-radius: 10px;
+    }
+
+    .legend h3 {
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .legend-item {
+        margin-bottom: 18px;
+    }
+
+    .legend-shape {
+        width: 100%;
+        height: 40px;
+        margin-bottom: 5px;
+    }
+
+    /* Shapes */
+    .terminator {
+        padding: 15px 40px;
+        border: 2px solid #b57bd2;
+        border-radius: 50px;
+        background: #f6e9ff;
+        text-align: center;
+        width: 350px;
+    }
+
+    .manual {
+        width: 420px;
+        background: #ffe9b5;
+        border: 2px solid #d1a44a;
+        padding: 20px;
+        clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%);
+        text-align: center;
+    }
+
+    .document {
+        width: 420px;
+        padding: 18px;
+        background: #e9f3ff;
+        border: 2px solid #7ea6d9;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    .multi-doc {
+        width: 450px;
+        padding: 18px;
+        background: #e0ffe8;
+        border: 2px solid #66c08b;
+        border-radius: 12px;
+        box-shadow: 4px 4px 0 #b2f5cb;
+        text-align: center;
+    }
+
+    /* Legend shapes */
+    .legend-terminator {
+        background: #f6e9ff;
+        border: 2px solid #b57bd2;
+        border-radius: 50px;
+    }
+
+    .legend-manual {
+        background: #ffe9b5;
+        border: 2px solid #d1a44a;
+        clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%);
+    }
+
+    .legend-document {
+        background: #e9f3ff;
+        border: 2px solid #7ea6d9;
+        border-radius: 10px;
+    }
+
+    .legend-multidoc {
+        background: #e0ffe8;
+        border: 2px solid #66c08b;
+        border-radius: 12px;
+        box-shadow: 4px 4px 0 #b2f5cb;
+    }
+
+    .arrow {
+        font-size: 30px;
+        margin-top: -10px;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- FLOWCHART -->
+    <div class="flowchart">
+
+        <h2>Flowchart — Pembayaran Piutang Dagang</h2>
+
+        <div class="terminator">START</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Sejumlah dokumen pembayaran piutang dagang diproses secara manual di kasir.</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Karyawan membuka surat, memisahkan cek & surat pemberitahuan.</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Menyiapkan rekap pengendalian surat pemberitahuan untuk setiap batch (2 lembar).</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Cek diproses untuk membuat slip setoran ke bank (2 lembar).</div>
+        <div class="arrow">▼</div>
+
+        <div class="multi-doc">Salinan 1 slip setoran + sejumlah cek dikirim ke bank<br>Salinan 2 tetap di kasir</div>
+        <div class="arrow">▼</div>
+
+        <div class="document">Salinan 2 slip setoran dicocokkan dengan rekap pengendalian surat.</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Digabungkan dengan rekap untuk diarsip di kasir.</div>
+        <div class="arrow">▼</div>
+
+        <div class="document">Salinan 2 rekap dikirim ke Departemen Buku Besar.</div>
+        <div class="arrow">▼</div>
+
+        <div class="document">Surat pemberitahuan dari pelanggan dikirim ke Departemen Piutang Dagang.</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Karyawan piutang dagang memposting surat pemberitahuan ke buku pembantu piutang.</div>
+        <div class="arrow">▼</div>
+
+        <div class="manual">Surat pemberitahuan diarsip di Departemen Piutang Dagang.</div>
+        <div class="arrow">▼</div>
+
+        <div class="terminator">END</div>
+
+    </div>
+
+    <!-- LEGEND -->
+    <div class="legend">
+        <h3>Legenda — Simbol</h3>
+
+        <div class="legend-item">
+            <div class="legend-shape legend-terminator"></div>
+            Terminator (Start/End)
+        </div>
+
+        <div class="legend-item">
+            <div class="legend-shape legend-manual"></div>
+            Manual Operation
+        </div>
+
+        <div class="legend-item">
+            <div class="legend-shape legend-document"></div>
+            Document
+        </div>
+
+        <div class="legend-item">
+            <div class="legend-shape legend-multidoc"></div>
+            Multi-Document
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
